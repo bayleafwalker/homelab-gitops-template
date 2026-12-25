@@ -6,6 +6,7 @@ TrueCharts/TrueForge, Talos, Flux, or chart project documentation remains the
 better source of truth.
 
 ## Core (agent entrypoints)
+- `plan.md` — where the template stands and its next step.
 - `onboarding.md` — first-time checklist for required values, dependencies, storage, networking, and service ramp-up.
 - `bootstrapping.md` — start-to-finish guide for standing up a 1-2 node cluster from this template (newcomer entrypoint).
 - `prompt-guide.md` — AI agent entrypoint (scope, guardrails, and validation).
